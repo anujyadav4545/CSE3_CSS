@@ -20,5 +20,5 @@ H1{
 div{
     padding: 20px 10px;
     margin: 10px 20px 30px;
-    border: 2px solid red;
+    border: 2px solid rgb(255, 0, 0);
 }
