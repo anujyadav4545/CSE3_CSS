@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    border: 2px solid gray;
+    padding: 20px;
+    margin: 20px;
+}
+
+.container h2 {
+    margin-bottom: 30px;
+}
+
+.card {
+    display: inline-block;
+    width: 220px;
+    height: 350px;
+    margin: 10px;
+    text-align: center;
+    vertical-align: top;
+}
+
+.book {
+    background-color: #f6de06;
+}
+
+.headphones {
+    background-color: #f10846;
+}
+
+.watch {
+    background-color: #3cf3db;
+}
+
+.card h3 {
+    margin-top: 40px;
+}
+
+.card p {
+    font-size: 20px;
+}
